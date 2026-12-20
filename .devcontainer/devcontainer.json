@@ -1,0 +1,17 @@
+{
+  "name": "EduShare Java Desktop",
+  "image": "mcr.microsoft.com/devcontainers/java:17",
+  "features": {
+    "ghcr.io/devcontainers/features/desktop-lite:1": {
+      "password": "vscode",
+      "webPort": "6080"
+    }
+  },
+  "forwardPorts": [6080],
+  "portsAttributes": {
+    "6080": {
+      "label": "Man hinh Java EduShare",
+      "onAutoForward": "notify"
+    }
+  }
+}
